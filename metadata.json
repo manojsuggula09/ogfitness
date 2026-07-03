@@ -1,0 +1,6 @@
+{
+  "name": "OG FITNESS",
+  "description": "Join OG FITNESS in Vijayawada for premium fitness training, modern equipment, expert trainers, strength training, weight loss, muscle building, and personalized workout guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
